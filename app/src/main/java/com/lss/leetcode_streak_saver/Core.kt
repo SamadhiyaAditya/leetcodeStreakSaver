@@ -32,7 +32,7 @@ object Config {
     val REMIND_MIN_LEFT = listOf(480, 240, 120)                  // 9:30 PM, 1:30 AM, 3:30 AM IST
     val HEALTH_MIN_LEFT = listOf(1260, 840)                      // 8:30 AM, 3:30 PM IST
     val BATTERY_WATCH_MIN_LEFT = (120..600 step 30).toList()     // every 30 min, 7:30 PM → 3:30 AM
-    const val LOW_BATTERY_PCT = 15
+    const val LOW_BATTERY_PCT = 7
     const val SESSION_WARN_DAYS = 3.0
     const val MISSED_RUN_HOURS = 9
 }

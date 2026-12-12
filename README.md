@@ -12,7 +12,7 @@ An Android app that protects your daily LeetCode streak by checking whether you 
 - **Automated background schedule (IST):**
   - **Health checks:** 8:30 AM and 3:30 PM
   - **Reminders:** 9:30 PM, 1:30 AM, and 3:30 AM (if no submission yet)
-  - **Low-battery protection:** Checks every 30 minutes between 7:30 PM and 3:30 AM; auto-submits early if battery is `≤ 15%` and not charging.
+  - **Low-battery protection:** Checks every 30 minutes between 7:30 PM and 3:30 AM; auto-submits early if battery is `≤ 7%` and not charging.
   - **Auto-submit:** 4:00 AM using `AlarmManager.setAlarmClock` (when exact alarms are permitted) to wake the device from deep sleep, with a 10-minute retry on transient errors.
 - **Session & reboot resilience:**
   - Warns when your `LEETCODE_SESSION` cookie is within 3 days of expiring.
